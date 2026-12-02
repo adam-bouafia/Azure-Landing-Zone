@@ -1,5 +1,7 @@
 # alz
 
+**Read online:** [adam-bouafia.github.io/Azure-Landing-Zone](https://adam-bouafia.github.io/Azure-Landing-Zone/)
+
 A production Azure Landing Zone for a fictional managed services client, built entirely in Bicep and deployed through Azure DevOps. This project simulates the infrastructure that an Azure Expert MSP delivers for enterprise client.
 
 ---
